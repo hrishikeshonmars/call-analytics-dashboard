@@ -1,0 +1,5 @@
+{
+  "name": "Call Center Analytics Dashboard",
+  "description": "A responsive web application that displays call analytics charts for voice agents, allows users to customize data, and saves their preferences using Supabase.",
+  "requestFramePermissions": []
+}

@@ -1,20 +1,48 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 📊 Call Analytics Dashboard (React + TypeScript + Supabase)
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1Eyn_527xDtOQG5cfbPtvdo-IabXVHWBJ
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+## Overview
+A React + TypeScript dashboard inspired by [superbryn.com](https://superbryn.com), built to visualize call analytics for voice agents.  
+Users can modify chart data after logging in with an email — values are saved in **Supabase** and reloaded on return.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Features
+- Styled with **TailwindCSS** for a clean, minimal UI  
+- **Recharts** used for data visualization  
+- **Supabase** integration for persistent user-specific data  
+- Editable chart data with overwrite confirmation  
+- Fully responsive & cloud-hosted  
+
+
+## 🧩 Functionality Flow
+1. User enters their email → fetched from Supabase  
+2. Dashboard displays analytics charts with dummy data  
+3. User updates data (e.g., call counts, durations)  
+4. Data is stored in Supabase under the user’s email  
+5. On revisit, previous data is loaded and confirmed before overwrite  
+
+
+## 🧠 Tech Stack
+- React + TypeScript  
+- Recharts  
+- TailwindCSS  
+- Supabase DB  
+
+
+## ▶️ Run Locally
+```bash
+git clone https://github.com/hrishikeshonmars/call-analytics-dashboard
+cd call-analytics-dashboard
+npm install
+npm start
+Then open http://localhost:3000
+```
+
+## ☁️ Deployed App
+Live URL:
+```
+🔗 https://call-analytics-dashboard-dusky.vercel.app/
+```
+
+## 🧑‍💻 Author
+Hrishikesh K. A  
+Full-Stack Developer
